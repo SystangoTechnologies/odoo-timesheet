@@ -72,3 +72,11 @@ that explains its license.
 OCA, or the [Odoo Community Association](http://odoo-community.org/), is a nonprofit
 organization whose mission is to support the collaborative development of Odoo features
 and promote its widespread use.
+
+
+## Contributing
+
+All contributions and bug fixes should be submitted as pull requests targeting the
+`18.0` branch. Before a pull request can be reviewed and merged, all automated tests,
+linting checks, and CI workflows must pass successfully.
+
